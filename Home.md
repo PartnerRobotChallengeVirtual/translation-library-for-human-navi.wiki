@@ -1,6 +1,6 @@
 Welcome to the translation-library-for-human-navi wiki! :bowtie:
 
-# Build Execution Environment of Google Cloud Translation on Windows
+# Environment Construction of Google Cloud Translation on Windows
 
 
 The library used for translation is "Translation API" of Google Cloud Translation.
@@ -51,7 +51,7 @@ In the following, the flow of the environment construction as of May 2019 is sho
 |![EnableCloudTranslationAPI5](wiki/images/EnableCloudTranslationAPI5.png)|
 |:-:|
 
-### 1.3 Create Credentials of Google Cloud (service account key).
+### 1.3 Create Credentials of Google Cloud (service account key)
 
 |![ServiceAccount1](wiki/images/ServiceAccount1.png)|
 |:-:|
@@ -71,7 +71,7 @@ In the following, the flow of the environment construction as of May 2019 is sho
 |![ServiceAccount6](wiki/images/ServiceAccount6.png)|
 |:-:|
 
-##  2. Set Environment Variable on Windows.
+##  2. Set Environment Variable on Windows
 
 |![Environment](wiki/images/Environment.png)|
 |:-:|
