@@ -15,11 +15,13 @@ In the following, the flow of the environment construction as of May 2019 is sho
 ###  1. Set up Google Cloud Platform Console project
 
 #### 1.1 Create Billing Information
-![Billing1](wiki/images/Billing1.png)
-![Billing2](wiki/images/Billing2.png)
-![Billing3](wiki/images/Billing3.png)
-![Billing4](wiki/images/Billing4.png)
-![Billing5](wiki/images/Billing5.png)
+|![Billing0](wiki/images/Billing0.png)|
+|![Billing1](wiki/images/Billing1.png)|
+|![Billing2](wiki/images/Billing2.png)|
+|![Billing3](wiki/images/Billing3.png)|
+|![Billing4](wiki/images/Billing4.png)|
+|![Billing5](wiki/images/Billing5.png)|
+|:-:|
 
 #### 1.2 Enable Cloud Translation API
 ![EnableCloudTranslationAPI1](wiki/images/EnableCloudTranslationAPI1.png)
